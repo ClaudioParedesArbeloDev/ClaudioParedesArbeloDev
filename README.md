@@ -65,7 +65,6 @@ Full Stack developer from **Rosario, Argentina** and founder of **Code & Lens So
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| 🛒 **[appKiosco](https://github.com/ClaudioParedesArbeloDev/appKiosco)** | POS multiplataforma offline-first para comercios: ventas, caja, stock, Mercado Pago Point, sync en tiempo real | Flutter · Riverpod · Drift · Laravel |
 | 🏥 **[Residencia Carlota · App](https://github.com/ClaudioParedesArbeloDev/ResidenciaCarlotaFront)** · **[API](https://github.com/ClaudioParedesArbeloDev/ResidenciaCarlotaBack)** | Gestión clínica de residencias geriátricas: historia clínica, CIE-10, prescripciones, signos vitales, camas, roles | Flutter · Laravel 13 · Sanctum |
 | 🎓 **[Code & Lens Platform](https://github.com/ClaudioParedesArbeloDev/platform-laravel-taildwind)** | Plataforma de cursos en producción: pagos, aula virtual, asistencia, blog, tienda de software, ES/EN | Laravel 12 · Livewire · Tailwind |
 | 🛍️ **[GLD Servicios](https://github.com/ClaudioParedesArbeloDev/GLD-Services)** | E-commerce para cliente con panel admin, Mercado Pago y cotización de envíos | React · Express · MySQL · Auth0 |
