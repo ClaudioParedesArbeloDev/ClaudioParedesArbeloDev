@@ -13,16 +13,41 @@
 
 ### 🇪🇸 Sobre mí
 
-Desarrollador Full Stack de **Rosario, Argentina** y fundador de **Code & Lens Solutions**. Diseño y mantengo productos en producción: un **SaaS multi-tenant de gestión comercial** con backend Laravel y apps Flutter que funcionan offline, un sistema de **gestión clínica para residencias geriátricas** y una **plataforma educativa** con alumnos reales. También soy docente de programación frontend y backend.
+Desarrollador Full Stack de **Rosario, Argentina** y fundador de **Code & Lens Solutions**. Desde 2023 diseño, desarrollo y vendo **software de gestión por suscripción** que usan comercios reales: un backend Laravel multi-tenant y apps Flutter que funcionan sin internet. También publiqué mi propia app en Google Play y App Store, y soy docente de programación en una escuela provincial de Santa Fe.
 
-- 🔭 Hoy: APIs en Laravel + apps Flutter para Android, iOS, Windows, Linux y web.
-- 🧩 Integraciones: Mercado Pago (pagos, suscripciones, Point), Auth0, Google Sign-In, WebSockets (Reverb / Socket.io), Zipnova.
-- 🚀 Deploy propio en VPS con Nginx y PM2.
-- 🎓 Docente de React, Node.js/Express y MongoDB.
+- 🧩 Integraciones: Mercado Pago (pagos, suscripciones, Point), WhatsApp Cloud API, Auth0, WebSockets.
+- ✅ Más de 270 tests automatizados respaldan el backend del producto.
+- 🚀 Deploy propio en VPS Linux con Nginx y PM2.
+- 🎓 Docente de frontend y de backend con Node.js y Express.
 
 ### 🇬🇧 About me
 
-Full Stack developer from **Rosario, Argentina** and founder of **Code & Lens Solutions**. I build and run production products: a **multi-tenant retail management SaaS** (Laravel backend + offline-first Flutter apps), a **clinical management system for elderly care homes**, and an **e-learning platform** with real students. I also teach frontend and backend programming.
+Full Stack developer from **Rosario, Argentina** and founder of **Code & Lens Solutions**. Since 2023 I have designed, built and sold **subscription business software** used by real shops: a multi-tenant Laravel backend with offline-first Flutter apps. I also published my own app on Google Play and the App Store, and I teach programming at a public night school.
+
+---
+
+### 📦 En producción / Live products
+
+| Producto | Qué hace |
+|---|---|
+| 🛒 **[Gestión Negocio](https://claudioparedes.site/software/gestion-negocio)** | Ventas, caja, stock y clientes para comercios |
+| 🏋️ **[Gestión Gimnasios](https://claudioparedes.site/software/gestion-gimnasios)** | Socios, cuotas, control de ingreso y rutinas |
+| 🐾 **[Gestión Veterinaria](https://claudioparedes.site/software/gestion-veterinaria)** | Pacientes, historia clínica, vacunas y ventas |
+| 🏥 **[Gestión Residencias](https://claudioparedes.site/software/gestion-residencias)** | Residentes, medicación, personal y menús de geriátricos |
+| 🔧 **Manos a la Obra** · [Google Play](https://play.google.com/store/apps/details?id=com.codeandlens.manosalaobra) · [App Store](https://apps.apple.com/app/id6834621856) | Encontrar profesionales de oficios por zona, chatear y contratar |
+| 🎓 **[Plataforma Code & Lens](https://claudioparedes.site)** | Cursos, ebooks y software, con alumnos activos |
+
+---
+
+### 💻 Código para mirar / Code to read
+
+| Repositorio | Qué vas a ver | Stack |
+|---|---|---|
+| 🏋️ **[Gestión de Gimnasios](https://github.com/ClaudioParedesArbeloDev/Sistema-Gestion-Gimnasio)** | La app de un producto real: sin conexión, tiempo real, tests y capturas | Flutter · Riverpod · Drift |
+| 💈 **[Turnos](https://github.com/ClaudioParedesArbeloDev/turnos-peluqueria)** | Demo de reservas para peluquería, con tests, CI y Docker | TypeScript · React · Express · Zod |
+| 🎓 **[Plataforma educativa](https://github.com/ClaudioParedesArbeloDev/platform-laravel-taildwind)** | Cursos, pagos, aula virtual, asistencia, blog y tienda | Laravel 12 · Livewire · Tailwind |
+| 🛍️ **[GLD Servicios](https://github.com/ClaudioParedesArbeloDev/GLD-Services)** | E-commerce para un cliente, con panel admin y envíos | React · Express · MySQL · Auth0 |
+| ⚡ **[Portfolio](https://github.com/ClaudioParedesArbeloDev/nextjs-porfolio)** | Server Components que leen cursos en vivo con Prisma | Next.js 16 · Prisma |
 
 ---
 
@@ -43,6 +68,7 @@ Full Stack developer from **Rosario, Argentina** and founder of **Code & Lens So
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -61,15 +87,9 @@ Full Stack developer from **Rosario, Argentina** and founder of **Code & Lens So
 
 ---
 
-### 🚀 Proyectos destacados / Featured projects
+### ✍️ Contenido / Writing
 
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| 🛒 **[appKiosco](https://github.com/ClaudioParedesArbeloDev/appKiosco)** | POS multiplataforma offline-first para comercios: ventas, caja, stock, Mercado Pago Point, sync en tiempo real | Flutter · Riverpod · Drift · Laravel |
-| 🏥 **[Residencia Carlota · App](https://github.com/ClaudioParedesArbeloDev/ResidenciaCarlotaFront)** · **[API](https://github.com/ClaudioParedesArbeloDev/ResidenciaCarlotaBack)** | Gestión clínica de residencias geriátricas: historia clínica, CIE-10, prescripciones, signos vitales, camas, roles | Flutter · Laravel 13 · Sanctum |
-| 🎓 **[Code & Lens Platform](https://github.com/ClaudioParedesArbeloDev/platform-laravel-taildwind)** | Plataforma de cursos en producción: pagos, aula virtual, asistencia, blog, tienda de software, ES/EN | Laravel 12 · Livewire · Tailwind |
-| 🛍️ **[GLD Servicios](https://github.com/ClaudioParedesArbeloDev/GLD-Services)** | E-commerce para cliente con panel admin, Mercado Pago y cotización de envíos | React · Express · MySQL · Auth0 |
-| ⚡ **[Portfolio Next.js](https://github.com/ClaudioParedesArbeloDev/nextjs-porfolio)** | Portfolio con Server Components que lee cursos en vivo con Prisma | Next.js 16 · Prisma |
+Ebooks de [deploy en VPS, JavaScript e IA](https://claudioparedes.site/ebooks) y contenido sobre programación en [YouTube](https://www.youtube.com/@codelens-solutions) e [Instagram](https://www.instagram.com/codelenssolutions/).
 
 ---
 
