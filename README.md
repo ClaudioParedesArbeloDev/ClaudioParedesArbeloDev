@@ -44,8 +44,9 @@ Full Stack developer from **Rosario, Argentina** and founder of **Code & Lens So
 | Repositorio | Qué vas a ver | Stack |
 |---|---|---|
 | 🏋️ **[Gestión de Gimnasios](https://github.com/ClaudioParedesArbeloDev/Sistema-Gestion-Gimnasio)** | La app de un producto real: sin conexión, tiempo real, tests y capturas | Flutter · Riverpod · Drift |
+| 📅 **[API de reservas de citas](https://github.com/ClaudioParedesArbeloDev/fastapi-booking-api)** | La base de datos impide que dos clientes reserven la misma hora; con roles, tests y CI | Python · FastAPI · PostgreSQL |
 | 💈 **[Turnos](https://github.com/ClaudioParedesArbeloDev/turnos-peluqueria)** | Demo de reservas para peluquería, con tests, CI y Docker | TypeScript · React · Express · Zod |
-| 🎓 **[Plataforma educativa](https://github.com/ClaudioParedesArbeloDev/platform-laravel-taildwind)** | Cursos, pagos, aula virtual, asistencia, blog y tienda | Laravel 12 · Livewire · Tailwind |
+| 🎓 **[Plataforma educativa](https://github.com/ClaudioParedesArbeloDev/platform-laravel-taildwind)** | Cursos, pagos, aula virtual, asistencia, blog y tienda | Laravel 12 · Tailwind |
 | 🛍️ **[GLD Servicios](https://github.com/ClaudioParedesArbeloDev/GLD-Services)** | E-commerce para un cliente, con panel admin y envíos | React · Express · MySQL · Auth0 |
 | ⚡ **[Portfolio](https://github.com/ClaudioParedesArbeloDev/nextjs-porfolio)** | Server Components que leen cursos en vivo con Prisma | Next.js 16 · Prisma |
 
@@ -55,11 +56,14 @@ Full Stack developer from **Rosario, Argentina** and founder of **Code & Lens So
 
 **Backend**
 <p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
 
@@ -81,6 +85,7 @@ Full Stack developer from **Rosario, Argentina** and founder of **Code & Lens So
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
   <img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
